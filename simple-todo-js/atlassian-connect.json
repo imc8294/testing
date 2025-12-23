@@ -1,0 +1,61 @@
+{
+
+  "key": "hf-js-testing-plugin",
+
+  "name": "HuggingFace JS App",
+
+  "description": "A simple JavaScript app hosted on Hugging Face, embedded in Jira",
+
+  "baseUrl": "https://huggingface.co/spaces/IN4609/testing",
+
+  "vendor": {
+
+    "name": "Testing",
+
+    "url": "#"
+
+  },
+
+  "authentication": {
+
+    "type": "none"
+
+  },
+
+  "modules": {
+
+    "generalPages": [
+
+      {
+
+        "key": "hf-js-page",
+
+        "name": {
+
+          "value": "HuggingFace JS App"
+
+        },
+
+        "url": "/",
+
+        "location": "system.top.navigation.bar",
+
+        "icon": {
+
+          "width": 16,
+
+          "height": 16,
+
+          "url": "https://huggingface.co/front/assets/favicon.png"
+
+        }
+
+      }
+
+    ]
+
+  }
+
+}
+
+ 
